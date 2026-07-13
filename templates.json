@@ -1,0 +1,20 @@
+[
+  {
+    "name": "main-app",
+    "label": "主应用模板",
+    "description": "Garfish 主应用模板",
+    "type": "main",
+    "repo": "lishenchan/gg-cli-template-main-app",
+    "version": "latest",
+    "packageManager": "pnpm"
+  },
+  {
+    "name": "micro-app",
+    "label": "微应用模板",
+    "description": "Garfish 微应用模板",
+    "type": "micro",
+    "repo": "lishenchan/gg-cli-template-micro-app",
+    "version": "latest",
+    "packageManager": "pnpm"
+  }
+]
