@@ -5,8 +5,7 @@
     "description": "Garfish 主应用模板",
     "type": "main",
     "repo": "lishenchan/gg-cli-template-main-app",
-    "version": "latest",
-    "packageManager": "pnpm"
+    "version": "latest"
   },
   {
     "name": "micro-app",
@@ -14,7 +13,6 @@
     "description": "Garfish 微应用模板",
     "type": "micro",
     "repo": "lishenchan/gg-cli-template-micro-app",
-    "version": "latest",
-    "packageManager": "pnpm"
+    "version": "latest"
   }
 ]
