@@ -4,8 +4,8 @@
     "label": "主应用模板",
     "description": "Garfish 主应用模板",
     "type": "main",
-    "source": "github",
-    "url": "lishenchan/gg-cli-template-main-app",
+    "source": "git",
+    "url": "https://github.com/gz-fronted/gg-cli-template-main-app.git",
     "version": "latest"
   },
   {
@@ -13,8 +13,8 @@
     "label": "微应用模板",
     "description": "Garfish 微应用模板",
     "type": "micro",
-    "source": "github",
-    "url": "lishenchan/gg-cli-template-micro-app",
+    "source": "git",
+    "url": "https://github.com/gz-fronted/gg-cli-template-micro-app.git",
     "version": "latest"
   }
 ]
